@@ -46,5 +46,6 @@ To track my learning, show growth over time, and remind future-me where I starte
 ## Contact
 
 GitHub: https://github.com/alfredjoseph0405-commits
+
 LinkedIn: https://www.linkedin.com/in/alfredjosephw/
 
